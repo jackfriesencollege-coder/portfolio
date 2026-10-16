@@ -59,6 +59,19 @@ export const site = {
      `slug` just decides the web address, e.g. /certifications/cswa.pdf    */
   certifications: [
     {
+      slug: 'haas-basic-mill-operator',
+      name: 'Haas Basic Mill Operator',
+      abbr: '',
+      issuer: 'Haas Automation',
+      earned: 'October 2026',
+      note: 'Issued by Haas Factory Outlet, Denver, CO',
+      credentialId: 'fda9a6106',
+      /* PDF on Drive; verifyUrl is Haas's own copy of the certificate. */
+      driveFileId: '1c43VDRA_0n8l6Wf-7y-TblQb7WnnOon5',
+      verifyUrl: 'https://learn.haascnc.com/certificate/fda9a6106',
+      aspectRatio: '842 / 663',
+    },
+    {
       slug: 'cswa',
       name: 'SOLIDWORKS Design Associate',
       abbr: 'CSWA',
@@ -68,6 +81,7 @@ export const site = {
       note: 'Academic exam at Colorado State University',
       credentialId: 'C-UYG8SQLPBR',
       driveFileId: '18y64vhOyYjHFU9oSi9A_OTW7dlIeoEVt',
+      verifyUrl: '',
       /* Certificates are landscape; this keeps the viewer the right shape. */
       aspectRatio: '3 / 2',
     },

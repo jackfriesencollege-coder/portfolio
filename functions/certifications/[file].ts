@@ -22,7 +22,7 @@ export const onRequestGet: PagesFunction = async ({ params, request }) => {
   const slug = String(requested ?? '').replace(/\.pdf$/i, '');
 
   const cert = site.certifications.find((c) => c.slug === slug);
-  if (!cert) {
+  if (!cert || !cert.driveFileId) {
     return new Response('Not found', {
       status: 404,
       headers: { 'content-type': 'text/plain; charset=utf-8' },

@@ -35,40 +35,52 @@ const certs = site.certifications;
               </div>
 
               <div class="actions">
-                <a href={`/certifications/${cert.slug}.pdf?download`} class="btn">
-                  Download
-                </a>
-                <a
-                  href={`/certifications/${cert.slug}.pdf`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn--ghost"
+                {cert.driveFileId ? (
+                  <>
+                    <a href={`/certifications/${cert.slug}.pdf?download`} class="btn">
+                      Download
+                    </a>
+                    <a
+                      href={`/certifications/${cert.slug}.pdf`}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="btn btn--ghost"
+                    >
+                      Open
+                    </a>
+                  </>
+                ) : (
+                  <a href={cert.verifyUrl} target="_blank" rel="noopener noreferrer" class="btn">
+                    View certificate
+                  </a>
+                )}
+              </div>
+            </div>
+
+            {cert.driveFileId && (
+              <>
+                <object
+                  data={`/certifications/${cert.slug}.pdf`}
+                  type="application/pdf"
+                  class="cert__viewer"
+                  style={`aspect-ratio: ${cert.aspectRatio};`}
+                  title={`${cert.name} certificate`}
                 >
-                  Open
-                </a>
-              </div>
-            </div>
+                  <div class="cert__fallback">
+                    <a href={`/certifications/${cert.slug}.pdf`} class="btn">
+                      Open the PDF
+                    </a>
+                  </div>
+                </object>
 
-            <object
-              data={`/certifications/${cert.slug}.pdf`}
-              type="application/pdf"
-              class="cert__viewer"
-              style={`aspect-ratio: ${cert.aspectRatio};`}
-              title={`${cert.name} certificate`}
-            >
-              <div class="cert__fallback">
-                <a href={`/certifications/${cert.slug}.pdf`} class="btn">
-                  Open the PDF
-                </a>
-              </div>
-            </object>
-
-            {/* Phones can rarely render an embedded PDF legibly. */}
-            <div class="cert__mobile">
-              <a href={`/certifications/${cert.slug}.pdf`} class="btn">
-                View certificate
-              </a>
-            </div>
+                {/* Phones can rarely render an embedded PDF legibly. */}
+                <div class="cert__mobile">
+                  <a href={`/certifications/${cert.slug}.pdf`} class="btn">
+                    View certificate
+                  </a>
+                </div>
+              </>
+            )}
           </article>
         ))}
       </section>
