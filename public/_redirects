@@ -4,3 +4,7 @@
 # Keep this rule specific. A wildcard like /resume/* would also match the
 # /resume page itself and send visitors to the PDF instead.
 /resume/Jack-Friesen-Resume.pdf  /resume.pdf  301
+
+# Manufacturing projects briefly had their own tab before moving under Projects.
+/manufacturing  /projects/manufacturing-projects  301
+/manufacturing/  /projects/manufacturing-projects  301
