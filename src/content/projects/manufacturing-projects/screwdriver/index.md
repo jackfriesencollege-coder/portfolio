@@ -9,6 +9,8 @@ timeframe: 'Fall 2026'
 
 ## Drop-forged screwdriver
 
+![The completed drop-forged flathead screwdriver with its knurled handle, held over a desk](./screwdriver-forged-complete.jpg)
+
 A screwdriver forged from steel bar stock. The tip was forged to shape, then
 ground to its final profile on the belt grinder. The handle was finished on the
 lathe, where we knurled it for grip.
@@ -19,7 +21,7 @@ lathe, where we knurled it for grip.
 
 ![Jack grinding the forged screwdriver tip on a belt grinder, with sparks coming off the belt](./screwdriver-grinding.jpg)
 
-![The finished forged screwdriver held up in the shop, with its knurled handle wrapped in a shop rag](./screwdriver-forged-finished.jpg)
+![The forged screwdriver held up in the shop, with its knurled handle wrapped in a shop rag](./screwdriver-forged-finished.jpg)
 
 ## Injection-molded screwdriver
 
