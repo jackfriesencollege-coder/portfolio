@@ -32,3 +32,21 @@ runner, which were trimmed off to leave the finished part.
 ![The screwdriver straight out of the mold, with plastic flash and the runner still attached to the handle](./molded-as-shot.jpg)
 
 ![The finished injection-molded screwdriver with the flash trimmed off the white handle](./molded-finished.jpg)
+
+## Lessons learned
+
+### Get into the lab early
+
+As with the clock, starting early paid off. I finished with time to spare, which
+let me check my measurements and put together a process and metrology sheet I was
+proud of.
+
+**Tip:** leave time at the end for measuring and documentation.
+
+### Forging and grinding take labor
+
+Drop forging and grinding were new processes to me, and the way we did them in
+the shop both take a lot of hands-on work.
+
+**Tip:** when designing a part, only call for forging or hand grinding if the
+part needs it. Leaving them out can save a lot of cost.
