@@ -24,26 +24,29 @@ slot milled between them.
 
 ## Cost estimate for one clock
 
-| Material or part | Cost | Basis |
+| Material or part | Cost | Source |
 |---|--:|---|
-| Aluminum base, 3/8 × 2 in, about 8 in | $5.00 | [Bar price](https://speedymetals.com/p-2267-38-x-2-6061-t6511-aluminum-extruded.aspx), assumed length |
-| Brass holder stock | $4.00 | Assumed |
-| Steel holder stock | $1.50 | Assumed |
-| Acrylic face | $3.00 | Assumed |
-| Movement and hands | $6.00 | [10-pack price](https://www.etsy.com/listing/566200661) |
-| **Materials** | **$19.50** | |
+| Aluminum base, 3/8 × 2 in bar, 8 in | $9.00 | [McMaster 8975K59](https://www.mcmaster.com/8975K59/), $13.50/ft |
+| 360 brass rod, 3/4 in dia, 3 in | $10.99 | [McMaster 8953K95](https://www.mcmaster.com/8953K95/), $43.94/ft |
+| 12L14 steel rod, 3/4 in dia, 3 in | $3.37 | [McMaster 90075K192](https://www.mcmaster.com/90075K192/), $13.47/ft |
+| Cast acrylic, 1/8 in, 6 × 6 in | $4.27 | [McMaster 8560K275](https://www.mcmaster.com/8560K275/), $8.54 per 6 × 12 in |
+| Movement and hands | $6.00 | [Etsy 10-pack](https://www.etsy.com/listing/566200661) (McMaster does not sell these) |
+| **Materials** | **$33.63** | |
 
-| Operation | Estimated hours |
+Cost is the share of each bar or sheet that one clock uses. Cut sizes are approximate.
+
+| Operation (trained machinist) | Hours |
 |---|--:|
-| Mill (base) | 3.0 |
-| Lathe (holders) | 3.0 |
-| Laser cutter (face) | 0.5 |
-| Sanding, chamfer and bead blast | 6.0 |
-| Assembly | 0.25 |
-| **Total** | **12.75** |
+| Mill the base | 1.0 |
+| Turn the brass holder | 1.0 |
+| Turn the steel holder | 1.0 |
+| Finish both holders | 1.0 |
+| Finish the base | 2.0 |
+| Acrylic face | 1.5 |
+| **Total** | **7.5** |
 
-Labor is 12.75 hours at $27.74 per hour ([BLS median machinist wage, 2024](https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm)), or $353.69.
-**One clock costs about $373.** This counts wages only, not shop overhead.
+Labor is 7.5 hours at $27.74 per hour ([BLS median machinist wage, 2024](https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm)), or $208.05.
+**One clock costs about $242.** This counts wages only, not shop overhead.
 
 ## Efficiency improvement proposal
 
@@ -56,20 +59,20 @@ Labor is 12.75 hours at $27.74 per hour ([BLS median machinist wage, 2024](https
 
 | | Automated (no labor) | EMEC processes |
 |---|--:|--:|
-| Materials | $125,000 | $195,000 |
+| Materials | $215,800 | $336,300 |
 | Machine and energy | $40,000 | not counted |
 | Finishing media | $5,000 | not counted |
 | Fixtures and programming | $10,000 | not counted |
-| Labor | excluded | $3,536,850 |
-| **Total** | **$180,000** | **$3,731,850** |
-| **Per clock** | **$18** | **$373** |
-| **Time** | **667 hours** | **127,500 hours** |
+| Labor | excluded | $2,080,500 |
+| **Total** | **$270,800** | **$2,416,800** |
+| **Per clock** | **$27** | **$242** |
+| **Time** | **667 hours** | **75,000 hours** |
 
-Assumptions for the automated line: materials at $12.50 per clock in volume, 8
-minutes of machine time per clock at $30 per hour, and a 4-minute slowest step.
-That is about 28 days of nonstop running, against about 61 years for one person
-using EMEC processes. Automation removes almost all of the cost because labor
-dominates the hand-built clock.
+Automated materials use McMaster's long-bar and full-sheet prices. Machine,
+media and fixture costs are assumptions, based on 8 minutes of machine time per
+clock at $30 per hour and a 4-minute slowest step. That is about 28 days of
+nonstop running, against about 36 years for one person using EMEC processes.
+Automation removes most of the cost because labor dominates the hand-built clock.
 
 ## Lessons learned
 

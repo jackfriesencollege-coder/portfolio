@@ -11,9 +11,9 @@ timeframe: 'Fall 2026'
 
 ![The completed drop-forged flathead screwdriver with its knurled handle, held over a desk](./screwdriver-forged-complete.jpg)
 
-A screwdriver forged from steel bar stock. The tip was forged to shape, then
-ground to its final profile on the belt grinder. The handle was finished on the
-lathe, where we knurled it for grip.
+A screwdriver forged from steel bar stock. The tip was forged to shape, ground
+to its final profile on the belt grinder and heat treated. The handle was faced
+and CNC machined, then knurled for grip.
 
 ![The forging station in the shop, with a hydraulic press beside an anvil](./screwdriver-forge-press.jpg)
 
@@ -35,17 +35,36 @@ runner, which were trimmed off to leave the finished part.
 
 ## Cost estimate for one screwdriver
 
+| Material | Cost | Source |
+|---|--:|---|
+| Forged: A2 tool steel rod, 5/16 in dia, 6 in | $3.67 | [McMaster 8888K411](https://www.mcmaster.com/8888K411/), $7.34/ft |
+| Forged: 6061 aluminum rod, 1 in dia, 5 in | $4.97 | [McMaster 8974K13](https://www.mcmaster.com/8974K13/), $11.93/ft |
+| Molded: Black steel driver shaft, 1/4 in | $2.44 | [McMaster 6972A24](https://www.mcmaster.com/6972A24/) (closest match, hex tip) |
+| Molded: HDPE pellets, 0.15 lb | $2.91 | [McMaster 7202N14](https://www.mcmaster.com/7202N14/), $96.85 per 5 lb |
+
+Cost is the share of each bar or pail that one part uses. Sizes, grades and
+plastic weight are approximate.
+
+| Forged driver operation | Hours |
+|---|--:|
+| Facing and CNC work | 1.0 |
+| Knurling | 0.5 |
+| Forging | 0.5 |
+| Grinding | 1.0 |
+| Heat treatment | 0.5 |
+| **Total** | **3.5** |
+
+The molded driver needs only the 10 minutes the injection molder takes to heat
+between parts.
+
 | | Forged | Injection molded |
 |---|--:|--:|
-| Materials | $6.00 | $1.00 |
-| Estimated hours | 6.0 | 0.5 |
-| Labor at $27.74 per hour | $166.44 | $13.87 |
-| **Total** | **$172.44** | **$14.87** |
+| Materials | $8.64 | $5.35 |
+| Hours | 3.5 | 0.17 |
+| Labor at $27.74 per hour | $97.09 | $4.62 |
+| **Total** | **$105.73** | **$9.97** |
 
-Materials and hours are estimates. Forged: steel rod $2 and aluminum handle bar
-$4; forging 1.5 hours, grinding 1.5, lathe and knurling 2, assembly 1. Molded:
-shaft $0.75 and plastic $0.25; loading, molding and trimming. The wage is the
-[BLS median machinist wage, 2024](https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm), without shop overhead.
+The wage is the [BLS median machinist wage, 2024](https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm), without shop overhead.
 
 ## Efficiency improvement proposal
 
@@ -58,29 +77,30 @@ shaft $0.75 and plastic $0.25; loading, molding and trimming. The wage is the
 
 | | Automated (no labor) | EMEC processes |
 |---|--:|--:|
-| Materials | $40,000 | $60,000 |
+| Materials | $52,700 | $86,400 |
 | Dies | $8,000 | not counted |
 | Machine and energy | $15,000 | not counted |
-| Labor | excluded | $1,664,400 |
-| **Total** | **$63,000** | **$1,724,400** |
-| **Time** | **333 hours** | **60,000 hours** |
+| Labor | excluded | $970,900 |
+| **Total** | **$75,700** | **$1,057,300** |
+| **Time** | **333 hours** | **35,000 hours** |
 
 ### Injection molded
 
 | | Automated (no labor) | EMEC processes |
 |---|--:|--:|
-| Materials | $9,000 | $10,000 |
+| Materials | $31,700 | $53,500 |
 | Mold | $20,000 | not counted |
 | Machine and energy | $833 | not counted |
-| Labor | excluded | $138,700 |
-| **Total** | **$29,833** | **$148,700** |
-| **Time** | **14 hours** | **5,000 hours** |
+| Labor | excluded | $46,233 |
+| **Total** | **$52,533** | **$99,733** |
+| **Time** | **14 hours** | **1,667 hours** |
 
-Die, mold and machine costs are estimates. The automated times assume a
-2-minute slowest step for forging and 8 molded parts every 40 seconds. The EMEC
-times equal about 29 years (forged) and 2.4 years (molded) for one person. The
-mold is the largest automated cost, and it pays off because it is spread over
-thousands of parts.
+Automated materials use McMaster's bulk prices where it offers them. Die, mold
+and machine costs are assumptions, with a 2-minute slowest step for forging and
+8 molded parts every 40 seconds. The EMEC times equal about 17 years (forged) and
+0.8 years (molded) for one person. For the molded driver, the bought-in steel
+shaft is the largest material cost, so buying shafts in volume is the next saving
+to chase.
 
 ## Lessons learned
 
