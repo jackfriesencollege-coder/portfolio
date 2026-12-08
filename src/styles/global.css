@@ -318,3 +318,32 @@ a:hover {
 .skip-link:focus {
   left: 0;
 }
+
+/* Tables in write-ups. They scroll sideways on narrow screens. */
+.prose table {
+  display: block;
+  overflow-x: auto;
+  border-collapse: collapse;
+  margin-block: 1.5em;
+  font-size: 0.92rem;
+}
+
+.prose th,
+.prose td {
+  border-bottom: 1px solid var(--rule);
+  padding: 0.5rem 1rem 0.5rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.prose th {
+  border-bottom-color: var(--rule-strong);
+}
+
+.prose [align='right'] {
+  text-align: right;
+}
+
+.prose [style*='text-align: right'] {
+  text-align: right;
+}

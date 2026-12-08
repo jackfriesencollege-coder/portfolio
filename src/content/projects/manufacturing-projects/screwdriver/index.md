@@ -33,6 +33,55 @@ runner, which were trimmed off to leave the finished part.
 
 ![The finished injection-molded screwdriver with the flash trimmed off the white handle](./molded-finished.jpg)
 
+## Cost estimate for one screwdriver
+
+| | Forged | Injection molded |
+|---|--:|--:|
+| Materials | $6.00 | $1.00 |
+| Estimated hours | 6.0 | 0.5 |
+| Labor at $27.74 per hour | $166.44 | $13.87 |
+| **Total** | **$172.44** | **$14.87** |
+
+Materials and hours are estimates. Forged: steel rod $2 and aluminum handle bar
+$4; forging 1.5 hours, grinding 1.5, lathe and knurling 2, assembly 1. Molded:
+shaft $0.75 and plastic $0.25; loading, molding and trimming. The wage is the
+[BLS median machinist wage, 2024](https://www.bls.gov/ooh/production/machinists-and-tool-and-die-makers.htm), without shop overhead.
+
+## Efficiency improvement proposal
+
+- **Forged:** use induction heating and a closed-die forging press, so the tip comes out near its final shape and needs little grinding. Turn and knurl handles on a CNC lathe with a bar feeder.
+- **Molded:** use an 8-cavity mold with robot-loaded shafts, and gates designed to leave little to trim.
+
+## Mass production: 10,000 screwdrivers
+
+### Forged
+
+| | Automated (no labor) | EMEC processes |
+|---|--:|--:|
+| Materials | $40,000 | $60,000 |
+| Dies | $8,000 | not counted |
+| Machine and energy | $15,000 | not counted |
+| Labor | excluded | $1,664,400 |
+| **Total** | **$63,000** | **$1,724,400** |
+| **Time** | **333 hours** | **60,000 hours** |
+
+### Injection molded
+
+| | Automated (no labor) | EMEC processes |
+|---|--:|--:|
+| Materials | $9,000 | $10,000 |
+| Mold | $20,000 | not counted |
+| Machine and energy | $833 | not counted |
+| Labor | excluded | $138,700 |
+| **Total** | **$29,833** | **$148,700** |
+| **Time** | **14 hours** | **5,000 hours** |
+
+Die, mold and machine costs are estimates. The automated times assume a
+2-minute slowest step for forging and 8 molded parts every 40 seconds. The EMEC
+times equal about 29 years (forged) and 2.4 years (molded) for one person. The
+mold is the largest automated cost, and it pays off because it is spread over
+thousands of parts.
+
 ## Lessons learned
 
 ### Get into the lab early
