@@ -1,16 +1,16 @@
 ---
 title: 'Manufacturing Projects'
-blurb: 'Four parts made by hand in a manufacturing class: a desk clock, a coaster, a drop-forged screwdriver and an injection-molded screwdriver.'
+blurb: 'Four parts made in a manufacturing class: a desk clock, a coaster, a drop-forged screwdriver and an injection-molded screwdriver, plus a GD&T drawing.'
 date: 2026-12-01
-tags: ['Mill', 'Lathe', 'Laser cutter', 'Forging', 'Injection molding']
+tags: ['Mill', 'CNC', 'Lathe', 'Laser cutter', 'Forging', 'Injection molding', 'GD&T']
 cover: './cover.jpg'
 coverAlt: 'The finished desk clock: a clear laser-cut acrylic face standing in a milled aluminum base between a brass and a steel holder'
 role: 'Class projects'
 timeframe: 'Fall 2026'
 ---
 
-Four projects from my fall 2026 manufacturing class, each made by hand in the
-shop on the mill, lathe, laser cutter, forge and injection molder.
+Four projects from my fall 2026 manufacturing class, made in the
+shop on the mill, CNC mill, lathe, laser cutter, forge and injection molder.
 
 <!-- Faces of people who haven't agreed to appear on the site are blurred. -->
 
@@ -29,7 +29,15 @@ slot milled between them.
 
 ## 2. Coaster
 
-The second project of the class was a coaster. Photos coming soon.
+A hexagonal coaster with a lattice of triangular pockets, CNC-machined from
+2024 aluminum on a Haas mill. The program used a shoulder mill, a 1/8-inch flat
+endmill for the pockets and a chamfer mill for the edges.
+
+![The finished aluminum coaster held in one hand, showing its hexagonal outline and triangular pocket pattern](./coaster-top.jpg)
+
+![The other face and side of the coaster, showing its thickness and the pockets cut through the lattice](./coaster-underside.jpg)
+
+![The Haas CNC mill running the second operation of the coaster program](./coaster-cnc-mill.jpg)
 
 ## 3. Drop-forged screwdriver
 
@@ -55,3 +63,15 @@ finished part.
 ![The screwdriver straight out of the mold, with plastic flash and the runner still attached to the handle](./molded-as-shot.jpg)
 
 ![The finished injection-molded screwdriver with the flash trimmed off the white handle](./molded-finished.jpg)
+
+## GD&T drawing
+
+A geometric dimensioning and tolerancing drawing of a steel micrometer stand
+block, to ASME Y14.5-2018. It sets three datums and controls flatness,
+parallelism, perpendicularity, angularity of the 45° slot faces and the position
+of the tapped 3/8-16 hole.
+
+[![GD&T drawing of the micrometer stand block, with top, front and side views and feature control frames](./micrometer-stand-gdt.png)](/drawings/micrometer-stand-block-gdt.pdf)
+
+[Open the drawing as a PDF](/drawings/micrometer-stand-block-gdt.pdf). The part
+drawing is the property of makeitfrommetal.com and is shown here as coursework.
