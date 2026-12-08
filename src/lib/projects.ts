@@ -1,17 +1,25 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 
 /**
- * All projects, newest first.
+ * Every project page, including sub-pages, newest first.
  *
  * Anything marked `draft: true` stays visible while you're previewing
  * locally, but is left out of the published site.
  */
-export async function getProjects(): Promise<CollectionEntry<'projects'>[]> {
+export async function getAllPages(): Promise<CollectionEntry<'projects'>[]> {
   const all = await getCollection('projects', ({ data }) =>
     import.meta.env.PROD ? !data.draft : true,
   );
 
   return all.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
+}
+
+/**
+ * Projects that get their own card. A folder inside a project folder is a
+ * sub-page of it: reachable from the parent, but not listed on its own.
+ */
+export async function getProjects() {
+  return (await getAllPages()).filter((p) => !p.id.includes('/'));
 }
 
 /**

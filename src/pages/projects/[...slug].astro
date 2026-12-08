@@ -2,23 +2,30 @@
 import { render } from 'astro:content';
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { getProjects, formatDate } from '../../lib/projects';
+import { getAllPages, getProjects, formatDate } from '../../lib/projects';
 
 export async function getStaticPaths() {
   const projects = await getProjects();
 
-  return projects.map((project, i) => ({
-    params: { slug: project.id },
-    props: {
-      project,
-      // Projects are sorted newest-first, so "next" is the older one.
-      newer: i > 0 ? projects[i - 1] : null,
-      older: i < projects.length - 1 ? projects[i + 1] : null,
-    },
-  }));
+  return (await getAllPages()).map((project) => {
+    // -1 for sub-pages, which link back to their parent and have no pager.
+    const i = projects.findIndex((p) => p.id === project.id);
+    const parent = projects.find((p) => project.id.startsWith(`${p.id}/`)) ?? null;
+
+    return {
+      params: { slug: project.id },
+      props: {
+        project,
+        parent,
+        // Projects are sorted newest-first, so "next" is the older one.
+        newer: i > 0 ? projects[i - 1] : null,
+        older: i >= 0 && i < projects.length - 1 ? projects[i + 1] : null,
+      },
+    };
+  });
 }
 
-const { project, newer, older } = Astro.props;
+const { project, parent, newer, older } = Astro.props;
 const { title, blurb, date, cover, coverAlt, tags, role, timeframe, link, linkLabel } =
   project.data;
 
@@ -35,7 +42,9 @@ const facts = [
   <article>
     <!-- Header -->
     <header class="wrap section--tight head">
-      <a href="/projects" class="back">← All projects</a>
+      <a href={parent ? `/projects/${parent.id}` : '/projects'} class="back">
+        ← {parent ? parent.data.title : 'All projects'}
+      </a>
       <h1 class="head__title">{title}</h1>
       <p class="head__blurb prose">{blurb}</p>
 
